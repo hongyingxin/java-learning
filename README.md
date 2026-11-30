@@ -1,0 +1,134 @@
+# java-learning
+
+面向拥有约 8 年 JavaScript、TypeScript、Vue 开发经验，并接触过 Node.js、NestJS 的开发者，利用 30 天、每天 2～3 小时，在 AI 辅助下建立 Java 后端业务开发能力。
+
+目标是能够启动和理解 Java 后端项目，追踪请求到数据库的调用链，新增常规接口，编写 SQL，调试问题并审查 AI 生成的代码。学习重点是项目实践。
+
+## 从这里开始
+
+1. 阅读 [完整学习路线](ROADMAP.md)。
+2. 发送“开始 Day 1”，再按当天教材完成学习和练习。
+3. 发送“检查我的练习”获取代码 Review。
+4. 发送“今天学习结束”，根据实际完成情况更新 [学习进度](PROGRESS.md)。
+
+当前状态：仓库已初始化，30 天任务均未开始。尚未生成每日教材、示例或业务代码。
+
+## 学习方式
+
+以在线教程、AI 对照讲解、代码练习和业务实战相结合。优先对比 Java 与 JavaScript / TypeScript、Spring Boot 与 NestJS 的差异，跳过已掌握的通用编程知识。练习先自己尝试，再由 AI 讲解和审查。
+
+## 六、每日学习时间分配
+
+以每天 150 分钟为标准：
+
+| 学习任务 | 时间 | 内容 |
+|---|---|---|
+| 阅读教程 | 45 分钟 | 学习当天核心知识 |
+| AI 辅助讲解 | 30 分钟 | 前端知识对照、疑难解答 |
+| 代码实战 | 60 分钟 | 编写、运行、调试代码 |
+| 知识总结 | 15 分钟 | 整理 Markdown 笔记 |
+
+如果当天只有 2 小时，优先保证核心知识学习和代码实战。
+
+如果当天有 3 小时，可以增加项目练习和复习时间。
+
+## 仓库导航
+
+```text
+java-learning/
+├── AGENTS.md                 # 个人背景、学习约束与 AI 教学规范
+├── README.md                 # 项目介绍、学习方式、资料导航
+├── ROADMAP.md                # 完整 30 天学习计划
+├── PROGRESS.md               # 每日进度、问题与验收记录
+├── docs/
+│   ├── 01-java-basics/        # Day 1～7 教材
+│   ├── 02-spring-boot/        # Day 8～14 教材
+│   ├── 03-database/           # Day 15～22 教材
+│   └── 04-project/            # Day 23～30 教材
+├── examples/                 # 可运行的知识点示例
+├── exercises/                # 每日练习与任务
+└── project/
+    └── social-server/        # 简化版语音社交服务端（待学习时实现）
+```
+
+## 七、学习资料
+
+### 主教材
+
+廖雪峰 Java 教程：
+
+https://liaoxuefeng.com/books/java/index.html
+
+第一阶段以该教程为主，不需要同时学习多套 Java 基础课程。
+
+### 辅助资料
+
+| 学习资料 | 地址 | 用途 |
+|---|---|---|
+| Java 官方教程 | https://dev.java/learn/ | Java 标准语法 |
+| JavaGuide | https://javaguide.cn/ | 知识补充 |
+| Spring 官方指南 | https://spring.io/guides | Spring Boot 实战 |
+| MyBatis | https://mybatis.org/mybatis-3/zh_CN/ | 持久层开发 |
+| MyBatis-Plus | https://baomidou.com/ | 数据库 CRUD |
+| 小林 coding | https://xiaolincoding.com/ | MySQL、Redis |
+| 若依 | https://doc.ruoyi.vip/ | 实际项目参考 |
+| 若依前后端分离版 | https://gitee.com/y_project/RuoYi-Vue | 项目源码参考 |
+
+### 廖雪峰 Java 教程学习优先级
+
+| 章节 | 学习优先级 |
+|---|---|
+| Java 快速入门 | 快速阅读 |
+| 面向对象编程 | 必须掌握 |
+| 异常处理 | 必须掌握 |
+| 反射 | 理解概念 |
+| 注解 | 必须掌握 |
+| 泛型 | 必须掌握 |
+| 集合 | 必须掌握 |
+| IO | 了解基础 |
+| 日期与时间 | 按需学习 |
+| 单元测试 | 掌握基础 |
+| 正则表达式 | 快速阅读 |
+| 加密与安全 | 按需学习 |
+| 多线程 | 了解基础 |
+| 网络编程 | 暂缓 |
+| 函数式编程 | 必须掌握 |
+| 设计模式 | 暂缓 |
+| Maven 基础 | 必须掌握 |
+| JDBC 编程 | 理解原理 |
+| XML 与 JSON | 快速阅读 |
+| Web 开发 | 选择性学习 |
+| Spring 开发 | 必须掌握 |
+| Spring Boot 开发 | 必须掌握 |
+| Spring Cloud 开发 | 暂缓 |
+
+## 九、推荐技术栈
+
+| 类型 | 技术 |
+|---|---|
+| Java 版本 | JDK 21 LTS |
+| 开发工具 | IntelliJ IDEA |
+| AI 工具 | Codex、Cursor |
+| 构建工具 | Maven |
+| 后端框架 | Spring Boot 3.x |
+| 数据库 | MySQL 8 |
+| 持久层 | MyBatis-Plus |
+| 缓存 | Redis |
+| 登录鉴权 | Spring Security、JWT |
+| 接口测试 | Apifox |
+| 接口文档 | Knife4j |
+| 单元测试 | JUnit |
+| 前端框架 | Vue 3、TypeScript |
+| 部署 | Docker |
+
+以上为默认学习技术栈。如果公司现有项目采用其他版本或技术方案，优先遵循公司实际项目。
+
+## 实战方向
+
+采用 Spring Boot 单体架构开发简化版语音社交服务端 `social-server`，链路为 Vue 3 → Spring Boot → MySQL / Redis。优先完成用户管理、登录鉴权、聊天室管理，其他模块根据进度安排。
+
+本次初始化仅创建文档和目录，不安装环境、不修改系统配置、不提前实现业务代码。
+
+## 经典面试题
+
+学习过程中同步准备少量高频经典题，例如 equals/hashCode、HashMap、Spring DI 与事务、MySQL 索引、缓存和接口性能排查。相关教学日安排 0～2 道，使用每日现有时间中的 10～15 分钟练习，先理解代码再练习口述。精选范围及学习节点见 `ROADMAP.md` 的“经典面试题学习规范”。
