@@ -11,7 +11,9 @@
 3. 发送“检查我的练习”获取代码 Review。
 4. 发送“今天学习结束”，根据实际完成情况更新 [学习进度](PROGRESS.md)。
 
-当前状态：仓库已初始化，30 天任务均未开始。尚未生成每日教材、示例或业务代码。
+当前状态：Day 1 环境学习已完成，简单打印练习和面试口述按用户要求跳过；继续 Day 2 的 Java 与 TypeScript 类型差异。实战业务代码尚未生成。
+
+Day 1 教材：[Java 运行链路与第一个程序](docs/01-java-basics/day-01-environment-and-hello-world.md)；[练习任务](exercises/day-01/README.md)。
 
 ## 学习方式
 
@@ -131,4 +133,4 @@ https://liaoxuefeng.com/books/java/index.html
 
 ## 经典面试题
 
-学习过程中同步准备少量高频经典题，例如 equals/hashCode、HashMap、Spring DI 与事务、MySQL 索引、缓存和接口性能排查。相关教学日安排 0～2 道，使用每日现有时间中的 10～15 分钟练习，先理解代码再练习口述。精选范围及学习节点见 `ROADMAP.md` 的“经典面试题学习规范”。
+学习过程中同步准备少量高频经典题，例如 equals/hashCode、HashMap、Spring DI 与事务、MySQL 索引、缓存和接口性能排查。仅在当前知识点恰好对应经典题时自然穿插，不固定题量、时长或口述验收。参考范围见 `ROADMAP.md` 的“经典面试题学习规范”。
