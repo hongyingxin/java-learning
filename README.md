@@ -134,3 +134,15 @@ https://liaoxuefeng.com/books/java/index.html
 ## 经典面试题
 
 学习过程中同步准备少量高频经典题，例如 equals/hashCode、HashMap、Spring DI 与事务、MySQL 索引、缓存和接口性能排查。仅在当前知识点恰好对应经典题时自然穿插，不固定题量、时长或口述验收。参考范围见 `ROADMAP.md` 的“经典面试题学习规范”。
+
+## 已生成的代码与教材
+
+| 主题 | 教材 | 运行入口 |
+|---|---|---|
+| 类、构造方法与封装 | [Day 3](docs/01-java-basics/day-03-oop-basics.md) | examples/day-03/UserBasicsDemo.java |
+| 接口、多态与构造方法注入 | [Day 4](docs/01-java-basics/day-04-interfaces-and-polymorphism.md) | examples/day-04/NotificationDemo.java |
+| 集合与对象相等性 | [Day 5](docs/01-java-basics/day-05-collections-and-equality.md) | examples/day-05/CollectionsDemo.java、UserEqualityDemo.java |
+
+对应练习放在 exercises/day-03 至 day-05，留给学习者自行完成。
+
+Day 5 泛型补充：[讲义](docs/01-java-basics/day-05-generics.md)，运行入口 `examples/day-05/GenericResponseDemo.java`。
