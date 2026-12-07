@@ -3,7 +3,7 @@
 - 计划时长：30 天，每天 2～3 小时。
 - 学习开始日期：2026-11-30。
 - 已完成：1 / 30 天（Day 1；简单练习和面试口述经用户要求跳过，不代表已验收这些项目）。
-- 当前状态：Day 5 讲解与语法回顾已覆盖，练习待验证；进入 Day 6 Lambda，Stream 与 Optional 尚未讲解。
+- 当前状态：Day 6 进行中，已讲 Lambda、Predicate 和 Stream.filter/toList，Stream.map 已讲，现进入 Optional；实际练习待验证。
 - 更新原则：仅按真实学习及验收情况更新；生成教材不代表完成学习。
 - 状态约定：未开始 → 进行中 → 待验收 → 已完成；未通过验收时记录问题并继续练习。
 
@@ -226,3 +226,30 @@
 - 用户继续学习，按 Day 路线进入 Lambda 排序回调；Day 5 不因讲解已覆盖就记为练习完成。
 - 新增 day-06-lambda.md、LambdaDemo.java 和练习任务，day-06 同步加入 IDEA 源码根，out 排除编译。
 - 使用 JDK 21 编译运行 LambdaDemo，升序与降序输出符合预期；尚未在 IDEA 界面再次运行验证。
+
+
+### Day 6：Lambda 接口调用与列表筛选
+
+- 根据用户反馈，重新拆解 Comparator 接口类型与 Lambda 实现的关系，再用 Predicate.test 举例。
+- 补齐 Predicate 与 Stream.filter/toList 讲义及 StreamFilterDemo 可运行示例；运行验证由导师完成，用户理解不自动标记掌握。
+- 当前进入 Stream 筛选第一节；map、Optional 尚待讲解。
+
+
+## 2026-12-07：Day 6 Stream.map
+
+- 根据用户对 toList 的疑问，已解释 List 与 Stream 类型变化和终止操作收集结果。
+- 新增 StreamMapDemo.java 与 day-06-stream-map.md，示范过滤空白昵称后转为长度列表。
+- 导师用 JDK 21 编译运行验证；用户理解与个人练习仍待反馈，Day 6 保持进行中。
+
+
+## 2026-12-07：Day 6 Optional 第一节
+
+- 用户反馈 filter/map 与 JS 思路基本一致，已简要介绍 String::length 方法引用。
+- 新增 OptionalDemo 与讲义，演示查找昵称、ofNullable 和 orElse；示例经导师运行验证。
+- Optional.map、惰性默认值及缺失抛异常的业务处理暂不铺开，等待后续学习；不自动标记 Day 6 完成。
+
+
+### Day 6 Optional.map
+
+- 继续 Optional 的有值转换与缺失跳过行为，比较 Stream.map 的多元素场景。
+- 更新 OptionalDemo 及讲义，并用 JDK 21 编译运行验证；学习者理解尚待反馈。
