@@ -90,3 +90,37 @@ String name = findNickname(1001L)
 与 Stream.map 对照：前者处理零或一个值，后者转换流中的元素。Optional.map 的转换结果如果是 null，会变为空 Optional；不要假设 Stream.map 会同样过滤 null。
 
 示例 OptionalDemo 已补充找到与缺失两种情况。TS 可近似对照 findNickname(id)?.toUpperCase() ?? "未知用户"，但 Optional 是真实对象，不是语法糖。先理解值流转，不提前引入更多 API。
+
+
+## 第三节：orElse 与 orElseGet 的执行时机
+
+```java
+found.orElse(createDefaultName());
+found.orElseGet(() -> createDefaultName());
+```
+
+orElse 接收默认值；按 Java 方法参数求值规则，createDefaultName() 在进入 orElse 前就执行，即使 found 有值也会执行。orElseGet 接收生成默认值的行为（Supplier），仅当 Optional 为空才调用它。
+
+`() -> createDefaultName()` 是无参数 Lambda，不是立即调用；括号表示不接收参数，箭头后是被调用时执行的行为。它是同步的延迟执行，不自动创建线程或 Promise。
+
+固定字符串默认值可以直接 orElse("未知用户")；生成默认值涉及数据库查询、计算或其他副作用时，按需使用 orElseGet。示例日志仅展示执行时机，未访问任何外部服务。
+
+Map.of 补充：返回不可修改的 Map 对象，不是 List；private/static/final 分别控制访问、是否属于类和字段重赋值。Map.of 的不可修改性并非来自 final。
+
+
+## 第四节：orElseThrow——缺失时终止当前流程
+
+```java
+String nickname = findNickname(9999L)
+        .orElseThrow(() -> new IllegalArgumentException("用户不存在"));
+```
+
+有值时返回 String；空时执行 Lambda 创建异常对象，由 orElseThrow 抛出。若抛出异常，赋值不会完成，当前方法后面的正常代码不会继续执行，直到匹配的 catch 处理或异常继续向调用方传播。参数是延迟创建异常的行为，不是先创建的默认值。
+
+对照 TS，行为类似先查询，再 if (nickname === undefined) throw new Error("用户不存在")。Java 这里使用 IllegalArgumentException 仅为本地演示；真实服务通常定义业务异常，再映射到合适的 HTTP 状态，不能认为它自动产生 404。
+
+OptionalDemo 同时验证有值和空值；main 里的 try/catch 只为让演示展示错误后正常结束，不建议业务代码捕获后伪装成功。异常的类型、throw/throws 和处理边界留到 Day 7。
+
+常用选择：orElse 提供现成默认值，orElseGet 仅空时生成默认值，orElseThrow 在缺失不允许继续时抛异常。不是所有查询缺失都要报错，取决于展示兜底还是操作所必需的数据。
+
+Day 6 的 Lambda、Stream 常用转换及 Optional 基础已讲解覆盖；个人练习尚待实际验证，不自动标记掌握。

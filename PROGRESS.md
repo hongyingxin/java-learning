@@ -3,7 +3,7 @@
 - 计划时长：30 天，每天 2～3 小时。
 - 学习开始日期：2026-11-30。
 - 已完成：1 / 30 天（Day 1；简单练习和面试口述经用户要求跳过，不代表已验收这些项目）。
-- 当前状态：Day 6 进行中，已讲 Lambda、Predicate 和 Stream.filter/toList，Stream.map 已讲，现进入 Optional；实际练习待验证。
+- 当前状态：按用户要求暂停进入 Day 8，回顾 Day 1～7；第一轮聚焦对象、构造方法、引用与 final，待反馈。
 - 更新原则：仅按真实学习及验收情况更新；生成教材不代表完成学习。
 - 状态约定：未开始 → 进行中 → 待验收 → 已完成；未通过验收时记录问题并继续练习。
 
@@ -17,7 +17,7 @@
 | Day 4 | Java 核心基础 | 面向对象进阶 | 继承、接口、抽象类、重载、重写 | 进行中 | 待补记 | 待记录 | 已讲解，示例已补齐；学习者练习待验证 |
 | Day 5 | Java 核心基础 | 集合与泛型 | List、Map、Set、泛型 | 进行中 | 待补记 | 待记录 | 已讲解，示例已补齐；学习者练习待验证 |
 | Day 6 | Java 核心基础 | 函数式编程 | Lambda、Stream、Optional | 进行中 | 2026-12-04 | 待记录 | Lambda 排序示例已准备；学习者练习待验证 |
-| Day 7 | Java 核心基础 | 综合基础 | 异常处理、注解、反射基础 | 未开始 | — | — | 待学习后记录 |
+| Day 7 | Java 核心基础 | 综合基础 | 异常处理、注解、反射基础 | 进行中 | 2026-12-08 | 待记录 | 异常、注解、反射已讲；个人练习待验证 |
 | Day 8 | Spring Boot 工程开发 | Maven 工程化 | pom.xml、依赖管理、构建、项目结构 | 未开始 | — | — | 待学习后记录 |
 | Day 9 | Spring Boot 工程开发 | Spring Boot 入门 | 项目启动、application.yml、环境配置 | 未开始 | — | — | 待学习后记录 |
 | Day 10 | Spring Boot 工程开发 | 接口开发 | Controller、GET、POST、参数接收 | 未开始 | — | — | 待学习后记录 |
@@ -253,3 +253,71 @@
 
 - 继续 Optional 的有值转换与缺失跳过行为，比较 Stream.map 的多元素场景。
 - 更新 OptionalDemo 及讲义，并用 JDK 21 编译运行验证；学习者理解尚待反馈。
+
+
+### Day 6 Optional 默认值求值
+
+- 已澄清 Map.of 返回 Map 对象与字段修饰符的含义。
+- 继续 orElse/orElseGet 参数求值差异，OptionalDemo 新增日志展示，导师编译运行验证通过；Day 6 保持进行中。
+
+
+## 2026-12-08：Day 6 Optional.orElseThrow
+
+- 补齐缺失时抛出异常的处理，明确 Lambda 创建异常、orElseThrow 负责抛出，不自动映射 HTTP 状态。
+- OptionalDemo 展示成功分支与空值异常分支，导师使用 JDK 21 编译运行验证。
+- Day 6 计划核心讲解已覆盖，实际练习待验证；尚未自动开始 Day 7。
+
+
+## 2026-12-08：Day 7 异常处理开始
+
+- 新增 ExceptionDemo、异常讲义与练习任务，同步配置 day-07 为 IDEA 源码根并排除 out。
+- 先讲 throw、按类型 catch 与流程传播；throws/受检异常留到下一节。
+- 导师使用 JDK 21 编译运行验证；尚未在 IDEA 界面实际运行，个人练习未验收。
+
+
+### Day 7：受检异常与 throws
+
+- 新增 CheckedExceptionDemo，只读项目文件，分别验证成功与 IOException 捕获分支。
+- 补充 throw 实际抛出与 throws 声明传播的差异，以及受检/非受检异常的编译规则。
+- 导师运行不代表学习者练习完成；Day 7 保持进行中，注解及反射尚未讲解。
+
+
+### Day 7：异常传播与 finally
+
+- 补齐上一节异常传播示例与讲义，新增 FinallyDemo 展示成功、失败和 return 的收尾顺序。
+- 导师使用 JDK 21 编译运行验证；个人练习尚待反馈，Day 7 继续进行，资源自动关闭、注解与反射待讲。
+
+
+### Day 7：try-with-resources
+
+- 新增 ResourceDemo 与异常讲义第五节，展示 BufferedReader 只读文件及自动关闭。
+- 用 JDK 21 编译运行，验证读取现有 README 和错误路径两种分支；未修改外部文件。
+- 异常处理基础讲解已覆盖，实际练习未验收；注解、反射继续留在 Day 7 学习。
+
+
+### Day 7：注解基础
+
+- 新增 AnnotationDemo 与 day-07-annotations.md，讲解元数据、@Override 的编译器检查和与 NestJS 装饰器的近似对应。
+- JDK 21 编译运行输出“管理员”；同时验证错误方法名保留 @Override 时编译失败。
+- 反射及运行时注解读取尚待讲解，Day 7 保持进行中。
+
+
+### Day 7：反射基础
+
+- 新增 ReflectionDemo 与 day-07-reflection.md，展示获取运行时类、查找公开方法及 invoke 调用。
+- 导师用 JDK 21 编译运行，返回值与直接调用一致；当前只要求理解概念。
+- 下一步串联注解与反射读取，未提前开始 Day 8，个人练习待验证。
+
+
+### Day 7：运行时注解与反射串联
+
+- 新增 RuntimeAnnotationDemo，展示自定义 Action 注解、RUNTIME 保留与 getAnnotation 读取；显式 invoke 与读标记分开。
+- 导师使用 JDK 21 编译运行验证；Day 7 基础讲解范围已覆盖，个人练习待反馈，未自动标记完成。
+
+
+## Day 1～7 巩固开始
+
+- 用户要求先巩固 Day 1～7，不进入 Day 8。
+- 已整理复习讲义与个人练习目录，分轮根据代码理解反馈调整，不固定面试题或口述流程。
+- 第一轮仅用 User 代码回顾对象、构造方法、共享引用与 final；当前待回答，不记录为通过。
+- 保留各天既有状态，Day 8 仍未开始。
