@@ -146,3 +146,19 @@ https://liaoxuefeng.com/books/java/index.html
 对应练习放在 exercises/day-03 至 day-05，留给学习者自行完成。
 
 Day 5 泛型补充：[讲义](docs/01-java-basics/day-05-generics.md)，运行入口 `examples/day-05/GenericResponseDemo.java`。
+
+
+## Day 1～7 巩固示例导航
+
+复习讲义：[Day 1～7 巩固](docs/01-java-basics/review-day-01-to-07.md)。下面的文件各有 main，可在 IDEA 中单独运行。
+
+| 主题 | 代码 |
+|---|---|
+| 接口与多态 | [InterfaceReviewDemo](examples/day-04/InterfaceReviewDemo.java) |
+| 构造方法注入 | [InjectionReviewDemo](examples/day-04/InjectionReviewDemo.java) |
+| Lambda 与 Stream | [StreamReviewDemo](examples/day-06/StreamReviewDemo.java) |
+| 不用 Lambda 与使用 Lambda 对比 | [PredicateComparisonDemo](examples/day-06/PredicateComparisonDemo.java) |
+| Optional 与缺失处理 | [OptionalReviewDemo](examples/day-06/OptionalReviewDemo.java) |
+| 异常流程 | [ExceptionReviewDemo](examples/day-07/ExceptionReviewDemo.java) |
+| 注解与反射 | [MetadataReviewDemo](examples/day-07/MetadataReviewDemo.java) |
+| 受检异常与资源关闭 | [ResourceReviewDemo](examples/day-07/ResourceReviewDemo.java) |
