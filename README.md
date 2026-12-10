@@ -162,3 +162,7 @@ Day 5 泛型补充：[讲义](docs/01-java-basics/day-05-generics.md)，运行�
 | 异常流程 | [ExceptionReviewDemo](examples/day-07/ExceptionReviewDemo.java) |
 | 注解与反射 | [MetadataReviewDemo](examples/day-07/MetadataReviewDemo.java) |
 | 受检异常与资源关闭 | [ResourceReviewDemo](examples/day-07/ResourceReviewDemo.java) |
+
+## Day 8 Maven
+
+[教材](docs/02-spring-boot/day-08-maven.md)；[示例 POM](examples/day-08/maven-demo/pom.xml)。本机运行：在示例目录执行 `./mvn-local.sh package`，再运行 `java -jar target/maven-demo-1.0.0-SNAPSHOT.jar`。

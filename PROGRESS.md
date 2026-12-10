@@ -3,7 +3,7 @@
 - 计划时长：30 天，每天 2～3 小时。
 - 学习开始日期：2026-11-30。
 - 已完成：1 / 30 天（Day 1；简单练习和面试口述经用户要求跳过，不代表已验收这些项目）。
-- 当前状态：继续 Day 1～7 巩固；用户已反馈理解接口注入、泛型和异常流程，当前回顾注解与反射。Day 8 未开始。
+- 当前状态：用户确认开始 Day 8 Maven；Day 1～7 已讲解和复习一轮，个人独立练习仍待验证，不统一标记全部掌握。
 - 更新原则：仅按真实学习及验收情况更新；生成教材不代表完成学习。
 - 状态约定：未开始 → 进行中 → 待验收 → 已完成；未通过验收时记录问题并继续练习。
 
@@ -18,7 +18,7 @@
 | Day 5 | Java 核心基础 | 集合与泛型 | List、Map、Set、泛型 | 进行中 | 待补记 | 待记录 | 已讲解，示例已补齐；学习者练习待验证 |
 | Day 6 | Java 核心基础 | 函数式编程 | Lambda、Stream、Optional | 进行中 | 2026-12-04 | 待记录 | Lambda 排序示例已准备；学习者练习待验证 |
 | Day 7 | Java 核心基础 | 综合基础 | 异常处理、注解、反射基础 | 进行中 | 2026-12-08 | 待记录 | 异常、注解、反射已讲；个人练习待验证 |
-| Day 8 | Spring Boot 工程开发 | Maven 工程化 | pom.xml、依赖管理、构建、项目结构 | 未开始 | — | — | 待学习后记录 |
+| Day 8 | Spring Boot 工程开发 | Maven 工程化 | pom.xml、依赖管理、构建、项目结构 | 进行中 | 2026-12-10 | 待记录 | 最小 Maven 工程 package 与 JAR 运行通过；学习者练习待验证 |
 | Day 9 | Spring Boot 工程开发 | Spring Boot 入门 | 项目启动、application.yml、环境配置 | 未开始 | — | — | 待学习后记录 |
 | Day 10 | Spring Boot 工程开发 | 接口开发 | Controller、GET、POST、参数接收 | 未开始 | — | — | 待学习后记录 |
 | Day 11 | Spring Boot 工程开发 | 分层架构 | Controller、Service、Mapper、Entity、DTO、VO | 未开始 | — | — | 待学习后记录 |
@@ -384,3 +384,12 @@
 - 新增 ResourceReviewDemo，串联 readFirstLine throws IOException、try-with-resources 与 main catch。
 - 导师验证现有 README 读取成功和错误路径捕获失败；文件内容未修改。
 - Day 1～7 继续巩固，不因补齐示例自动视为所有主题已掌握；Day 8 仍未开始。
+
+
+## 2026-12-10：Day 8 Maven 开始
+
+- 用户明确确认进入 Day 8，Day 1～7 复习一轮结束，不将未经验证的个人练习自动记为完成。
+- 本机无独立 mvn 命令；复用 IDEA 自带 Maven 3.9.16，脚本仅在当前进程选择 JDK 21，未安装软件或修改全局环境。
+- 创建 examples/day-08/maven-demo 标准 Maven 工程与完整 POM、App.java、便捷脚本；教材及练习已保存。
+- Maven package 成功，JAR 使用 JDK 21 运行打印 Hello, Maven!；工程当前无测试用例，不声称已有业务测试覆盖。
+- 当前讲解 POM、坐标及标准目录；依赖管理下一节继续，Day 9 未开始。
