@@ -83,3 +83,38 @@ Maven 用 pom.xml 与标准目录约定来组织编译、依赖和打包。先�
 - https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html
 - https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html
 - https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html
+
+
+## 第二节：添加第三方依赖
+
+当前完整 pom.xml 已增加 dependencies，声明 org.apache.commons:commons-lang3:3.18.0。这是为了演示而固定的版本，不声称最新。dependency 写在 dependencies 下，与 build/plugins 同级；依赖是业务代码使用的库，插件负责构建任务。
+
+```xml
+<dependencies>
+    <dependency>
+        <groupId>org.apache.commons</groupId>
+        <artifactId>commons-lang3</artifactId>
+        <version>3.18.0</version>
+    </dependency>
+</dependencies>
+```
+
+类比 package.json 声明 npm 依赖，但 Maven 坐标包含 groupId/artifactId/version 三部分。声明后在 IDEA Maven 面板重新加载工程，或运行 Maven 构建，它会解析、按需下载并添加到编译/运行类路径。通常从 Maven Central 获取，实际配置也可能指定镜像或私有仓库。缓存默认在 ~/.m2/repository，不在每个项目 node_modules 下。
+
+Java 的 import org.apache.commons.lang3.StringUtils 仅让源文件可用短类名，不负责下载依赖；POM 的坐标也不等于 Java 包路径，二者需查库文档确认。
+
+完整 DependencyDemo.java 位于 src/main/java/com/hong/learning。StringUtils.isBlank 支持 null，返回 true；String.isBlank 对 null 调用会抛空指针。本例用于展示外部类来源，不表示生产项目应为了一个简单判空专门引入库。
+
+在 Maven 项目目录执行：
+
+```bash
+./mvn-local.sh package
+./mvn-local.sh org.apache.maven.plugins:maven-dependency-plugin:3.8.1:copy-dependencies
+java -cp 'target/classes:target/dependency/*' com.hong.learning.DependencyDemo
+```
+
+macOS/Linux classpath 用冒号分隔，Windows 用分号。copy-dependencies 将依赖复制到 target/dependency，便于演示运行；日常在正确导入的 IDEA Maven 工程中直接运行 main，会由 IDE 配置运行类路径，不必每次复制。
+
+现有 App 不依赖外部库，所以原 java -jar 入口仍可运行。但普通 JAR 不自动包含第三方依赖，不要以为新 DependencyDemo 也能脱离依赖 JAR 单独运行；Spring Boot 的可执行打包后续另讲。
+
+练习：在 IDEA 的外部库中找到 commons-lang3，并打开 StringUtils 查看方法声明；先不背常用工具库 API。

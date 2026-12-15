@@ -393,3 +393,12 @@
 - 创建 examples/day-08/maven-demo 标准 Maven 工程与完整 POM、App.java、便捷脚本；教材及练习已保存。
 - Maven package 成功，JAR 使用 JDK 21 运行打印 Hello, Maven!；工程当前无测试用例，不声称已有业务测试覆盖。
 - 当前讲解 POM、坐标及标准目录；依赖管理下一节继续，Day 9 未开始。
+
+
+## 2026-12-15：Day 8 第三方依赖
+
+- 继续 Maven 依赖声明、坐标、本地缓存与 import 区别；不安装独立 Maven。
+- POM 新增固定版本 commons-lang3，新增完整 DependencyDemo；原 App 入口保留。
+- 本节构建和运行验证中，未标记学习者已掌握或进入 Day 9。
+
+- 本节验证结果：Maven package 与依赖复制成功，DependencyDemo 运行输出 true / false 符合预期；个人练习待验证。
