@@ -166,3 +166,8 @@ Day 5 泛型补充：[讲义](docs/01-java-basics/day-05-generics.md)，运行�
 ## Day 8 Maven
 
 [教材](docs/02-spring-boot/day-08-maven.md)；[示例 POM](examples/day-08/maven-demo/pom.xml)。本机运行：在示例目录执行 `./mvn-local.sh package`，再运行 `java -jar target/maven-demo-1.0.0-SNAPSHOT.jar`。
+
+
+## Day 9 Spring Boot
+
+[教材](docs/02-spring-boot/day-09-spring-boot.md) · [示例 POM](examples/day-09/boot-demo/pom.xml) · [练习](exercises/day-09/README.md)。使用 JDK 21，在 IDEA 运行 BootDemoApplication.main，访问 http://127.0.0.1:8090/api/ping。
