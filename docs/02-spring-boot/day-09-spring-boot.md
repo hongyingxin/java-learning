@@ -201,3 +201,49 @@ java -jar target/boot-demo-1.0.0-SNAPSHOT.jar --spring.profiles.active=dev
 YAML 用空格缩进。修改文件后需要重启才能让本例重新读取配置。若日志显示端口占用，检查已有实例或选择其他端口。Profile 的名称本身不会自动限制网络访问，实际效果由配置决定。
 
 动手部分见 [Day 9 练习](../../exercises/day-09/README.md)。能解释为什么 dev 文件只写端口也能保留基础配置的 address，即达到本节理解目标。
+
+## 第三节 · 启动参数与环境变量
+
+本节对应廖雪峰的 [加载配置文件](https://liaoxuefeng.com/books/java/springboot/configuration/index.html)。必须掌握如何在运行时覆盖端口，完整配置优先级理解即可。
+
+### 同一份应用，在运行时选择配置
+
+配置已经包含在 JAR 中时，可以通过启动参数覆盖设置。在 boot-demo 目录运行已有的 JAR。
+
+```sh
+java -jar target/boot-demo-1.0.0-SNAPSHOT.jar --spring.profiles.active=dev --server.port=8092
+```
+
+此时 dev 已激活，但端口为 8092，因为命令行参数覆盖了 application-dev.yml 的 8091。只更换启动参数时无需重新打包。修改源码或希望更新打包进去的配置文件时，才需重新构建 JAR。
+
+### 用环境变量表达同样的设置
+
+Node.js 常通过 process.env.PORT 读取端口。Spring Boot 也能读取环境变量，并把约定名称映射到配置项。
+
+| Spring 配置项 | 环境变量 |
+|---|---|
+| spring.profiles.active | SPRING_PROFILES_ACTIVE |
+| server.port | SERVER_PORT |
+
+macOS 的终端可执行以下命令。前面的赋值只作用于本次启动的进程，不修改全局环境。
+
+```sh
+SPRING_PROFILES_ACTIVE=dev SERVER_PORT=8092 java -jar target/boot-demo-1.0.0-SNAPSHOT.jar
+```
+
+与命令行参数的区别在于传递位置。程序实参进入 main 的 args，环境变量由进程环境提供，框架会分别读取。
+
+### 在 IDEA 中配置
+
+编辑 BootDemoApplication 的运行配置，两种方式选一种即可。
+
+- 程序实参填写 `--spring.profiles.active=dev --server.port=8092`。
+- 或清空相关程序实参，在环境变量（Environment variables）编辑器中分别添加 SPRING_PROFILES_ACTIVE=dev 和 SERVER_PORT=8092。字段未显示时通过修改选项显示。
+
+重启后看日志里的端口，访问 http://127.0.0.1:8092/api/ping。避免同时填了参数和环境变量后忘记哪一处生效。本例只涉及以下来源，优先顺序为命令行参数 → 操作系统环境变量 → application-dev.yml → application.yml；这不是 Spring Boot 全部配置来源的清单。
+
+### 日常开发的使用方式
+
+开发机可通过 IDEA 配置环境变量，服务器和容器由部署平台注入值。Spring Boot 默认不会像部分 Node.js 工具那样自动读取项目里的 .env 文件，需使用实际环境变量或明确配置加载方式。
+
+Day 9 的讲解范围到此覆盖启动、配置、Profile 和运行时覆盖。学习者切换练习仍待反馈。下一步 Day 10 进入 Controller、GET/POST、参数接收与 JSON，可提前看 [使用REST](https://liaoxuefeng.com/books/java/spring/web/rest/index.html)。

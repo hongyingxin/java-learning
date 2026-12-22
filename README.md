@@ -171,3 +171,18 @@ Day 5 泛型补充：[讲义](docs/01-java-basics/day-05-generics.md)，运行�
 ## Day 9 Spring Boot
 
 [教材](docs/02-spring-boot/day-09-spring-boot.md) · [示例 POM](examples/day-09/boot-demo/pom.xml) · [练习](exercises/day-09/README.md)。使用 JDK 21，在 IDEA 运行 BootDemoApplication.main，访问 http://127.0.0.1:8090/api/ping。
+
+
+## Day 10 HTTP 接口
+
+[教材](docs/02-spring-boot/day-10-rest-api.md) · [示例 POM](examples/day-10/rest-demo/pom.xml) · [练习](exercises/day-10/README.md)。运行 RestDemoApplication，访问 http://127.0.0.1:8093/api/users/1001。
+
+
+## Day 11 分层架构
+
+[教材](docs/02-spring-boot/day-11-layered-architecture.md) · [示例 POM](examples/day-11/layered-demo/pom.xml) · [练习](exercises/day-11/README.md)。启动 LayeredDemoApplication，默认监听本机 8095。
+
+
+## Day 12 Spring 容器
+
+[教材](docs/02-spring-boot/day-12-spring-container.md) · [示例 POM](examples/day-12/bean-demo/pom.xml) · [练习](exercises/day-12/README.md)。运行 BeanDemoApplication，在控制台观察容器获取的 Bean，本例不启动 HTTP 服务。
