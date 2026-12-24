@@ -1,10 +1,13 @@
 package com.hong.learning;
 
-import org.springframework.stereotype.Service;
-
-@Service
 public class UserService {
+    private final String nickname;
+
+    public UserService(String nickname) {
+        this.nickname = nickname;
+    }
+
     public String getNickname() {
-        return "hong";
+        return nickname;
     }
 }

@@ -492,3 +492,26 @@
 - 学习者反馈理解请求/响应对象的用途，继续到容器与 Bean，前面未验收练习继续保留。
 - 新建最小控制台 bean-demo，通过 ApplicationContext 获取两次 UserService，观察对象身份；本例无 HTTP 服务。
 - 预习导航、学习安排、完整代码与练习已保存。Maven package 成功，可执行 JAR 输出昵称 hong 和两次获取同一对象为 true，进程已正常退出。学习者运行与理解待反馈。
+
+
+## 2026-12-24 · Day 12 第二节，扫描与构造方法注入
+
+- 学习者理解 getBean 概念后询问实战意义，已说明容器与控制器区别，以及业务通常使用构造方法注入。
+- 本节沿用 Day 11 已验证的完整用户接口，区分启动时扫描注册和请求时业务调用，讲解 @Component、@Service、@RestController 的用途。
+- 教材和观察练习已保存，本轮仅文档更新，未改动或重新运行 Java 示例。学习者解释与操作待反馈，后续继续 @Bean 与 @Configuration。
+
+
+## 2026-12-24 · Day 12 第三节，Java 配置注册 Bean
+
+- 将独立 bean-demo 的 UserService 注册方式从 @Service 改为 AppConfig 中的 @Bean，启动入口不变，Day 11 接口工程不变。
+- 补完整配置类与 Service，说明 Spring 调用工厂方法、管理返回对象，关联 NestJS useFactory 的用途。
+- Maven package 成功，实际运行仍输出昵称 hong、两次获取同一实例 true；进程正常退出。教材保留第一节版本并注明当前运行代码位置。
+- 学习者观察练习待反馈，多个实现的注入选择后续继续。
+
+
+## 2026-12-24 · Day 12 第四节，选择同类型 Bean
+
+- 学习者将 @Bean 注册理解为 provider，继续用现有类演示两个同类型 Bean，使用 @Primary 设置默认候选，WelcomeService 通过构造方法 @Qualifier 选择访客实例。
+- 明确该双 UserService 是机制演示，第三方客户端等场景更常见，默认单例针对 Bean 定义。
+- 完整源码、前端对照和练习已保存，教材标明当前与早期版本区别。Maven package 成功，实际运行输出 hong、true 和欢迎游客，进程正常退出。
+- 学习者候选切换练习待反馈，Day 12 未标记验收完成，下一步收束后进入 Day 13。

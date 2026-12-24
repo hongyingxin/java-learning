@@ -14,6 +14,9 @@ public class BeanDemoApplication {
 
             System.out.println("昵称：" + first.getNickname());
             System.out.println("两次获取是否为同一对象：" + (first == second));
+
+            WelcomeService welcomeService = context.getBean(WelcomeService.class);
+            System.out.println(welcomeService.welcome());
         }
     }
 }
