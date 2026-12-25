@@ -186,3 +186,13 @@ Day 5 泛型补充：[讲义](docs/01-java-basics/day-05-generics.md)，运行�
 ## Day 12 Spring 容器
 
 [教材](docs/02-spring-boot/day-12-spring-container.md) · [示例 POM](examples/day-12/bean-demo/pom.xml) · [练习](exercises/day-12/README.md)。运行 BeanDemoApplication，在控制台观察容器获取的 Bean，本例不启动 HTTP 服务。
+
+
+## 后端能力提升与视频导航
+
+[视频导航与阶段安排](docs/backend-learning-guide.md)。沿用已有学习材料，通过数据库业务、项目排错和技术复习完善后端开发能力。
+
+
+## Day 13 接口规范
+
+[教材](docs/02-spring-boot/day-13-api-conventions.md) · [练习](exercises/day-13/README.md)。继续迭代 examples/day-11/layered-demo，运行 LayeredDemoApplication，默认本机端口 8095。

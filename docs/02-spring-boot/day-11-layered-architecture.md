@@ -1,5 +1,7 @@
 # Day 11 · 分层架构
 
+工程演进说明 · 本文保留 Day 11 的分层讲解。当前 layered-demo 已在 [Day 13](day-13-api-conventions.md) 加入请求参数校验，当前完整请求类与控制器见该章，启动类和端口继续沿用。
+
 ## 廖雪峰预习导航与当天安排
 
 1. 先看 [使用REST](https://liaoxuefeng.com/books/java/spring/web/rest/index.html)，复习 Controller 如何接收请求和返回 JSON。
