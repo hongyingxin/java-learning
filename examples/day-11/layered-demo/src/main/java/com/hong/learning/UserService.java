@@ -32,4 +32,18 @@ public class UserService {
         users.put(id, user);
         return user;
     }
+
+    public User updateUser(Long id, String nickname) {
+        if (nickname == null || nickname.isBlank()) {
+            throw new IllegalArgumentException("昵称不能为空");
+        }
+
+        return users.computeIfPresent(id,
+                (key, oldUser) -> new User(key, nickname.strip()));
+    }
+
+    public boolean deleteUser(Long id) {
+        User removedUser = users.remove(id);
+        return removedUser != null;
+    }
 }

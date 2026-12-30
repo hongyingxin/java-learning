@@ -195,4 +195,18 @@ Day 5 泛型补充：[讲义](docs/01-java-basics/day-05-generics.md)，运行�
 
 ## Day 13 接口规范
 
+[Day 13 源码导航](examples/day-13/README.md) · 代码保存在 Day 11 的 layered-demo 中持续迭代。
+
 [教材](docs/02-spring-boot/day-13-api-conventions.md) · [练习](exercises/day-13/README.md)。继续迭代 examples/day-11/layered-demo，运行 LayeredDemoApplication，默认本机端口 8095。
+
+
+## Day 14 用户接口综合练习
+
+[Day 14 源码导航](examples/day-14/README.md) · 代码保存在 Day 11 的 layered-demo 中持续迭代。
+
+[教材](docs/02-spring-boot/day-14-users-crud.md) · [练习](exercises/day-14/README.md)。沿用 layered-demo，运行 LayeredDemoApplication，提供 PUT 修改昵称和 DELETE 删除，串起用户 CRUD。
+
+
+## Day 15 MySQL 基础
+
+[教材](docs/03-database/day-15-mysql-basics.md) · [SQL 示例](examples/day-15/README.md) · [练习](exercises/day-15/README.md)。先认识用户表、主键与查询，已在DBeaver创建学习库和users表，查询两条示例记录成功，现有Java接口仍用内存数据。
