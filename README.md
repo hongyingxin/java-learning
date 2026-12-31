@@ -210,3 +210,8 @@ Day 5 泛型补充：[讲义](docs/01-java-basics/day-05-generics.md)，运行�
 ## Day 15 MySQL 基础
 
 [教材](docs/03-database/day-15-mysql-basics.md) · [SQL 示例](examples/day-15/README.md) · [练习](exercises/day-15/README.md)。先认识用户表、主键与查询，已在DBeaver创建学习库和users表，查询两条示例记录成功，现有Java接口仍用内存数据。
+
+
+## Day 16 SQL 进阶
+
+[教材](docs/03-database/day-16-sql-queries.md) · [SQL示例](examples/day-16/README.md) · [练习](exercises/day-16/README.md)。当前先学习排序分页，继续使用DBeaver学习库。
